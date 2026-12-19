@@ -1,10 +1,11 @@
 #!/bin/sh
 # Installs the snaplake CLI (INSTALL_GUIDE.md):
 #
-#   curl -fsSL https://raw.githubusercontent.com/ajith-joseph/snaplake-install/main/install.sh | sh
+#   curl -fsSL https://snaplake-web.fly.dev/install.sh | sh
 #
-# Served from the public repo ajith-joseph/snaplake-install, which each tagged release refreshes from this file
-# (.github/workflows/release.yml); edit it here, never there.
+# The website serves this file at /install.sh (copied in when the site is built, so the site serves master's copy). The
+# public repo ajith-joseph/snaplake-install serves it too, refreshed from this file by each tagged release
+# (.github/workflows/release.yml). Edit it here, never there.
 #
 # It downloads the native binary a release published to GHCR (`snaplake publishCli`, an OCI artifact
 # <registry>/snaplake/cli:<tag> holding one gzipped file), checks its sha256 against the registry's digest, and puts it

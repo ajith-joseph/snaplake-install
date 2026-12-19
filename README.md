@@ -8,7 +8,7 @@ notebooks, all in one run.
 On the machine you install from (Linux x86-64; Ubuntu 22.04+, Debian 12+ or RHEL/Rocky/Alma 9+):
 
 ```shell
-curl -fsSL https://raw.githubusercontent.com/ajith-joseph/snaplake-install/main/install.sh | sh
+curl -fsSL https://snaplake-web.fly.dev/install.sh | sh
 ```
 
 This downloads the latest `snaplake` binary, checks its checksum and puts it in `/usr/local/bin` (or `~/.local/bin`
